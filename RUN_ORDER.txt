@@ -1,0 +1,30 @@
+RUN THIS ORDER
+
+1. Install packages:
+pip install -r requirements.txt
+
+2. Initialize database:
+python database.py
+
+3. Generate fake supermarket data:
+python live_ingestion.py
+
+4. Preprocess data:
+python preprocess.py
+
+5. Train model:
+python train.py
+
+6. Start API:
+uvicorn main:app --reload
+
+7. Open API docs:
+http://127.0.0.1:8000/docs
+
+8. Start dashboard in another terminal:
+streamlit run frontend.py
+
+9. In dashboard:
+- click Ingest Live Data
+- click Run Preprocessing + Training
+- go to Predict Demand
